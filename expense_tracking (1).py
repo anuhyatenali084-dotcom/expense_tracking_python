@@ -31,6 +31,6 @@ while True:
         print("Total Spent:",total)
     
     else:
-        print("Invalid option! Please choose 1-5. ")
+        print("Invalid option! Please choose 1-4. ")
 
     
